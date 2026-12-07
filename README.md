@@ -152,4 +152,4 @@ const payload = decodePayload(token)
 
 
 ### 📄 License
-MIT — © 2025 [m4theesha](https://github.com/0xMatheesha)
+MIT — © 2026 [m4theesha](https://github.com/0xMatheesha)
